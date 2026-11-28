@@ -334,7 +334,7 @@
         ]
       },
       {
-        "id": "",
+        "id": "A5081121778",
         "name": "Samarth Mathur",
         "institutions": [
           "National Institutes of Health",
@@ -354,7 +354,7 @@
       },
       {
         "id": "A5059398432",
-        "name": "Andrews Sb",
+        "name": "S B Andrews",
         "institutions": [
           "National Institutes of Health",
           "National Cancer Institute"
@@ -444,7 +444,7 @@
     "pages": "eaea4296",
     "publisher": "American Association for the Advancement of Science (AAAS)",
     "kind": "article",
-    "citations": 1,
+    "citations": 2,
     "abstract": "Gastro-entero-pancreatic neuroendocrine tumors (GEP-NETs) are a rare subset of cancers with increasing incidence. Due to their slow growth and lack of targetable mutations, the identification of effective treatments remains limited. One reason behind this stagnation is the lack of applicable, accurate study models. One solution is patient tumor organoids (PTOs) that maintain tumor characteristics and can scale for high throughput assays. In this study, PTOs were generated from 35 tumors of pancreatic, small intestinal, and gastric origin, obtained from 17 patients. Important subtypes including hormone functional and MEN1 / VHL mutant GEP-NETs are represented, with each demonstrating growth in culture while maintaining GEP-NET immunohistochemistry and genomic characteristics. Half of G2/G3 tumors (10 of 20) could be cultured past passage 6, whereas G1 tumors ( n = 15) were capable of growth until passage 4. Therapeutic targeting of the PTOs displayed both tissue-origin and grade-based response to standard of care and investigational therapies while maintaining patient tumor sensitivity and resistance. Last, a successful PTO xenograft model was developed from one PTO line. This study describes GEP-NET organoid development that demonstrates feasibility for expansion, enabling their use for translational investigations.",
     "era": "NCI",
     "highlights": []
@@ -565,7 +565,7 @@
         ]
       },
       {
-        "id": "A5111945210",
+        "id": "A5024934444",
         "name": "Markku Miettinen",
         "institutions": [
           "National Institutes of Health",
@@ -624,7 +624,7 @@
         ]
       },
       {
-        "id": "A5139745358",
+        "id": "A5037178716",
         "name": "Ken Chih-Chien Cheng",
         "institutions": [
           "National Center for Advancing Translational Sciences"
@@ -1222,7 +1222,7 @@
     "pages": "e1012566",
     "publisher": "Public Library of Science (PLoS)",
     "kind": "article",
-    "citations": 37,
+    "citations": 40,
     "abstract": "Wild populations are increasingly threatened by human-mediated climate change and land use changes. As populations decline, the probability of inbreeding increases, along with the potential for negative effects on individual fitness. Detecting and characterizing runs of homozygosity (ROHs) is a popular strategy for assessing the extent of individual inbreeding present in a population and can also shed light on the genetic mechanisms contributing to inbreeding depression. Here, we analyze simulated and empirical datasets to demonstrate the downstream effects of program selection and long-term demographic history on ROH inference, leading to context-dependent biases in the results. Through a sensitivity analysis we evaluate how various parameter values impact ROH-calling results, highlighting its utility as a tool for parameter exploration. Our results indicate that ROH inferences are sensitive to factors such as sequencing depth and ROH length distribution, with bias direction and magnitude varying with demographic history and the programs used. Estimation biases are particularly pronounced at lower sequencing depths, potentially leading to either underestimation or overestimation of inbreeding. These results are particularly important for the management of endangered species, as underestimating inbreeding signals in the genome can substantially undermine conservation initiatives. We also found that small true ROHs can be incorrectly lumped together and called as longer ROHs, leading to erroneous inference of recent inbreeding. To address these challenges, we suggest using a combination of ROH detection tools and ROH length-specific inferences, along with sensitivity analysis, to generate robust and context-appropriate population inferences regarding inbreeding history. We outline these recommendations for ROH estimation at multiple levels of sequencing effort, which are typical of conservation genomics studies.",
     "era": "OSU",
     "highlights": []
@@ -1445,7 +1445,7 @@
     "pages": "e2303043120",
     "publisher": "National Academy of Sciences",
     "kind": "article",
-    "citations": 54,
+    "citations": 55,
     "abstract": "Theory predicts that genetic erosion in small, isolated populations of endangered species can be assessed using estimates of neutral genetic variation, yet this widely used approach has recently been questioned in the genomics era. Here, we leverage a chromosome-level genome assembly of an endangered rattlesnake ( Sistrurus catenatus ) combined with whole genome resequencing data (N = 110 individuals) to evaluate the relationship between levels of genome-wide neutral and functional diversity over historical and future timescales. As predicted, we found positive correlations between genome-wide estimates of neutral genetic diversity (π) and inferred levels of adaptive variation and an estimate of inbreeding mutation load, and a negative relationship between neutral diversity and an estimate of drift mutation load. However, these correlations were half as strong for projected future levels of neutral diversity based on contemporary effective population sizes. Broadly, our results confirm that estimates of neutral genetic diversity provide an accurate measure of genetic erosion in populations of a threatened vertebrate. They also provide nuance to the neutral-functional diversity controversy by suggesting that while these correlations exist, anthropogenetic impacts may have weakened these associations in the recent past and into the future.",
     "era": "OSU",
     "highlights": []
@@ -1697,7 +1697,7 @@
     "pages": "4147-4154",
     "publisher": "Wiley",
     "kind": "article",
-    "citations": 358,
+    "citations": 361,
     "abstract": "Since allozymes were first used to assess genetic diversity in the 1960s and 1970s, biologists have attempted to characterize gene pools and conserve the diversity observed in domestic crops, livestock, zoos and (more recently) natural populations. Recently, some authors have claimed that the importance of genetic diversity in conservation biology has been greatly overstated. Here, we argue that a voluminous literature indicates otherwise. We address four main points made by detractors of genetic diversity's role in conservation by using published literature to firmly establish that genetic diversity is intimately tied to evolutionary fitness, and that the associated demographic consequences are of paramount importance to many conservation efforts. We think that responsible management in the Anthropocene should, whenever possible, include the conservation of ecosystems, communities, populations and individuals, and their underlying genetic diversity.",
     "era": "OSU",
     "highlights": []
@@ -1947,7 +1947,7 @@
     "pages": "3748",
     "publisher": "Springer Science and Business Media LLC",
     "kind": "article",
-    "citations": 18,
+    "citations": 19,
     "abstract": "Walnuts ( Juglans spp .) are economically important nut and timber species with a worldwide distribution. Using the published Persian walnut genome as a reference for the assembly of short reads from six Juglans species and several interspecific hybrids, we identified simple sequence repeats in 12 Juglans nuclear and organellar genomes. The genome-wide distribution and polymorphisms of nuclear and organellar microsatellites (SSRs) for most Juglans genomes have not been previously studied. We compared the frequency of nuclear SSR motifs and their lengths across Juglans , and identified section-specific chloroplast SSR motifs. Primer pairs were designed for more than 60,000 SSR-containing sequences based on alignment against assembled scaffold sequences. Of the >60,000 loci, 39,000 were validated by e-PCR using unique primer pairs. We identified primers containing 100% sequence identity in multiple species. Across species, sequence identity in the SSR-flanking regions was generally low. Although SSRs are common and highly dispersed in the genome, their flanking sequences are conserved at about 90 to 95% identity within Juglans and within species. In a few rare cases, flanking sequences are identical across species of Juglans . This comprehensive report of nuclear and organellar SSRs in Juglans and the generation of validated SSR primers will be a useful resource for future genetic analyses, walnut breeding programs, high-level taxonomic evaluations, and genomic studies in Juglandaceae .",
     "era": "Purdue",
     "highlights": []
