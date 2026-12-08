@@ -1,5 +1,5 @@
 {
-  "citations": 930,
+  "citations": 932,
   "h_index": 12,
   "i10_index": 13,
   "citations_by_year": [
@@ -49,8 +49,8 @@
     },
     {
       "year": 2026,
-      "citations": 230
+      "citations": 232
     }
   ],
-  "updated": "2026-12-04"
+  "updated": "2026-12-08"
 }

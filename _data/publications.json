@@ -444,7 +444,7 @@
     "pages": "eaea4296",
     "publisher": "American Association for the Advancement of Science (AAAS)",
     "kind": "article",
-    "citations": 2,
+    "citations": 3,
     "abstract": "Gastro-entero-pancreatic neuroendocrine tumors (GEP-NETs) are a rare subset of cancers with increasing incidence. Due to their slow growth and lack of targetable mutations, the identification of effective treatments remains limited. One reason behind this stagnation is the lack of applicable, accurate study models. One solution is patient tumor organoids (PTOs) that maintain tumor characteristics and can scale for high throughput assays. In this study, PTOs were generated from 35 tumors of pancreatic, small intestinal, and gastric origin, obtained from 17 patients. Important subtypes including hormone functional and MEN1 / VHL mutant GEP-NETs are represented, with each demonstrating growth in culture while maintaining GEP-NET immunohistochemistry and genomic characteristics. Half of G2/G3 tumors (10 of 20) could be cultured past passage 6, whereas G1 tumors ( n = 15) were capable of growth until passage 4. Therapeutic targeting of the PTOs displayed both tissue-origin and grade-based response to standard of care and investigational therapies while maintaining patient tumor sensitivity and resistance. Last, a successful PTO xenograft model was developed from one PTO line. This study describes GEP-NET organoid development that demonstrates feasibility for expansion, enabling their use for translational investigations.",
     "era": "NCI",
     "highlights": []
@@ -869,7 +869,7 @@
     "pages": "68",
     "publisher": "Springer Science and Business Media LLC",
     "kind": "article",
-    "citations": 3,
+    "citations": 4,
     "abstract": "Juglans cinerea L. (2n = 16), commonly known as butternut, is a diploid species native to the eastern forests of the United States and Canada. It plays a crucial ecological role as a food source for wildlife and is traditionally used as a medicine by tribal communities. Butternut populations have severely declined over 50 years due to butternut canker disease (BCD). The ability of butternut to hybridize with Japanese walnut, which exhibits resistance to BCD, complicates hybrid identification based on morphological traits alone. In this study, we assembled the chloroplast genome of butternut using next-generation sequencing, resulting in a genome size of 160,289 bp. The genome comprises 112 genes, including 78 protein-coding genes, 30 tRNA genes, and four rRNA genes, with a GC content of 36%. Comparative analysis revealed 1,156 SNPs, including 500 species-specific SNPs between 13 butternut and 6 Japanese walnut accessions. Of these, 367 SNPs were in coding regions, 32 of which exhibited unique variations causing codon and amino acid changes between the two species. We developed and validated 12 species-specific CAPS markers in matK and ycf1 genes for assessing the genetic background of Juglans species. The ycf1 gene displayed the highest variability, harboring 37 unique SNPs, many resulting in non-synonymous mutations. The newly sequenced chloroplast genome of J. cinerea and the identified SNP resources provide valuable genetic tools for characterizing butternut’s genetic diversity and distinguishing it from Japanese walnut. These findings enhance our understanding of Juglans species and contribute significantly to plant genetics and genomics by comprehensively analyzing chloroplast genomes and SNP variation, addressing a critical gap in previous studies.",
     "era": "OSU",
     "highlights": []
@@ -2010,7 +2010,7 @@
     "pages": "250-258",
     "publisher": "Elsevier BV",
     "kind": "article",
-    "citations": 102,
+    "citations": 103,
     "abstract": "",
     "era": "IITR",
     "highlights": []
