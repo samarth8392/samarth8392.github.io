@@ -560,15 +560,13 @@
         "id": "A5067560793",
         "name": "Elijah F. Edmondson",
         "institutions": [
-          "Frederick National Laboratory for Cancer Research",
-          "National Cancer Institute"
+          "Frederick National Laboratory for Cancer Research"
         ]
       },
       {
         "id": "A5024934444",
         "name": "Markku Miettinen",
         "institutions": [
-          "National Institutes of Health",
           "National Cancer Institute"
         ]
       },
@@ -604,8 +602,7 @@
         "id": "A5139733182",
         "name": "Sudipto Das",
         "institutions": [
-          "Frederick National Laboratory for Cancer Research",
-          "National Cancer Institute"
+          "Frederick National Laboratory for Cancer Research"
         ]
       },
       {
@@ -619,8 +616,7 @@
         "id": "A5047456350",
         "name": "Þorkell Andrésson",
         "institutions": [
-          "Frederick National Laboratory for Cancer Research",
-          "National Cancer Institute"
+          "Frederick National Laboratory for Cancer Research"
         ]
       },
       {
@@ -889,7 +885,6 @@
         "id": "A5027689256",
         "name": "Andrew L. Sinkoe",
         "institutions": [
-          "National Institutes of Health",
           "National Cancer Institute"
         ]
       },
@@ -897,7 +892,6 @@
         "id": "A5032270617",
         "name": "Darryl Nousome",
         "institutions": [
-          "National Institutes of Health",
           "National Cancer Institute"
         ]
       },
@@ -905,7 +899,6 @@
         "id": "A5081121778",
         "name": "Samarth Mathur",
         "institutions": [
-          "National Institutes of Health",
           "National Cancer Institute"
         ]
       },
@@ -913,7 +906,6 @@
         "id": "A5010311406",
         "name": "Xiaolin Wu",
         "institutions": [
-          "National Institutes of Health",
           "National Cancer Institute"
         ]
       },
@@ -921,7 +913,6 @@
         "id": "A5080551882",
         "name": "Stacey L. Doran",
         "institutions": [
-          "National Institutes of Health",
           "National Cancer Institute"
         ]
       },
@@ -936,7 +927,6 @@
         "id": "A5070669850",
         "name": "James L. Gulley",
         "institutions": [
-          "National Institutes of Health",
           "National Cancer Institute"
         ]
       }
@@ -1222,7 +1212,7 @@
     "pages": "e1012566",
     "publisher": "Public Library of Science (PLoS)",
     "kind": "article",
-    "citations": 42,
+    "citations": 43,
     "abstract": "Wild populations are increasingly threatened by human-mediated climate change and land use changes. As populations decline, the probability of inbreeding increases, along with the potential for negative effects on individual fitness. Detecting and characterizing runs of homozygosity (ROHs) is a popular strategy for assessing the extent of individual inbreeding present in a population and can also shed light on the genetic mechanisms contributing to inbreeding depression. Here, we analyze simulated and empirical datasets to demonstrate the downstream effects of program selection and long-term demographic history on ROH inference, leading to context-dependent biases in the results. Through a sensitivity analysis we evaluate how various parameter values impact ROH-calling results, highlighting its utility as a tool for parameter exploration. Our results indicate that ROH inferences are sensitive to factors such as sequencing depth and ROH length distribution, with bias direction and magnitude varying with demographic history and the programs used. Estimation biases are particularly pronounced at lower sequencing depths, potentially leading to either underestimation or overestimation of inbreeding. These results are particularly important for the management of endangered species, as underestimating inbreeding signals in the genome can substantially undermine conservation initiatives. We also found that small true ROHs can be incorrectly lumped together and called as longer ROHs, leading to erroneous inference of recent inbreeding. To address these challenges, we suggest using a combination of ROH detection tools and ROH length-specific inferences, along with sensitivity analysis, to generate robust and context-appropriate population inferences regarding inbreeding history. We outline these recommendations for ROH estimation at multiple levels of sequencing effort, which are typical of conservation genomics studies.",
     "era": "OSU",
     "highlights": []
@@ -1445,7 +1435,7 @@
     "pages": "e2303043120",
     "publisher": "National Academy of Sciences",
     "kind": "article",
-    "citations": 55,
+    "citations": 57,
     "abstract": "Theory predicts that genetic erosion in small, isolated populations of endangered species can be assessed using estimates of neutral genetic variation, yet this widely used approach has recently been questioned in the genomics era. Here, we leverage a chromosome-level genome assembly of an endangered rattlesnake ( Sistrurus catenatus ) combined with whole genome resequencing data (N = 110 individuals) to evaluate the relationship between levels of genome-wide neutral and functional diversity over historical and future timescales. As predicted, we found positive correlations between genome-wide estimates of neutral genetic diversity (π) and inferred levels of adaptive variation and an estimate of inbreeding mutation load, and a negative relationship between neutral diversity and an estimate of drift mutation load. However, these correlations were half as strong for projected future levels of neutral diversity based on contemporary effective population sizes. Broadly, our results confirm that estimates of neutral genetic diversity provide an accurate measure of genetic erosion in populations of a threatened vertebrate. They also provide nuance to the neutral-functional diversity controversy by suggesting that while these correlations exist, anthropogenetic impacts may have weakened these associations in the recent past and into the future.",
     "era": "OSU",
     "highlights": []
@@ -1692,7 +1682,7 @@
     "pages": "4147-4154",
     "publisher": "Wiley",
     "kind": "article",
-    "citations": 363,
+    "citations": 362,
     "abstract": "Since allozymes were first used to assess genetic diversity in the 1960s and 1970s, biologists have attempted to characterize gene pools and conserve the diversity observed in domestic crops, livestock, zoos and (more recently) natural populations. Recently, some authors have claimed that the importance of genetic diversity in conservation biology has been greatly overstated. Here, we argue that a voluminous literature indicates otherwise. We address four main points made by detractors of genetic diversity's role in conservation by using published literature to firmly establish that genetic diversity is intimately tied to evolutionary fitness, and that the associated demographic consequences are of paramount importance to many conservation efforts. We think that responsible management in the Anthropocene should, whenever possible, include the conservation of ecosystems, communities, populations and individuals, and their underlying genetic diversity.",
     "era": "OSU",
     "highlights": []
@@ -1724,7 +1714,7 @@
     "pages": "1540-1557",
     "publisher": "Wiley",
     "kind": "article",
-    "citations": 134,
+    "citations": 135,
     "abstract": "Populations with higher genetic diversity and larger effective sizes have greater evolutionary capacity (i.e., adaptive potential) to respond to ecological stressors. We are interested in how the variation captured in protein‐coding genes fluctuates relative to overall genomic diversity and whether smaller populations suffer greater costs due to their genetic load of deleterious mutations compared with larger populations. We analyzed individual whole‐genome sequences ( N = 74) from three different populations of Montezuma quail ( Cyrtonyx montezumae ), a small ground‐dwelling bird that is sustainably harvested in some portions of its range but is of conservation concern elsewhere. Our historical demographic results indicate that Montezuma quail populations in the United States exhibit low levels of genomic diversity due in large part to long‐term declines in effective population sizes over nearly a million years. The smaller and more isolated Texas population is significantly more inbred than the large Arizona and the intermediate‐sized New Mexico populations we surveyed. The Texas gene pool has a significantly smaller proportion of strongly deleterious variants segregating in the population compared with the larger Arizona gene pool. Our results demonstrate that even in small populations, highly deleterious mutations are effectively purged and/or lost due to drift. However, we find that in small populations the realized genetic load is elevated because of inbreeding coupled with a higher frequency of slightly deleterious mutations that are manifested in homozygotes. Overall, our study illustrates how population genomics can be used to proactively assess both neutral and functional aspects of contemporary genetic diversity in a conservation framework while simultaneously considering deeper demographic histories.",
     "era": "Purdue",
     "highlights": [
@@ -1765,7 +1755,7 @@
     "pages": "337-350",
     "publisher": "Springer Science and Business Media LLC",
     "kind": "article",
-    "citations": 22,
+    "citations": 18,
     "abstract": "",
     "era": "Purdue",
     "highlights": []
@@ -1818,7 +1808,7 @@
     "pages": "1369-1381",
     "publisher": "Springer Science and Business Media LLC",
     "kind": "article",
-    "citations": 22,
+    "citations": 18,
     "abstract": "",
     "era": "Purdue",
     "highlights": []
@@ -1852,8 +1842,7 @@
         "id": "A5016728178",
         "name": "Robert E. Ricklefs",
         "institutions": [
-          "University of Missouri–St. Louis",
-          "University of Missouri"
+          "University of Missouri–St. Louis"
         ]
       },
       {
@@ -2010,7 +1999,7 @@
     "pages": "250-258",
     "publisher": "Elsevier BV",
     "kind": "article",
-    "citations": 103,
+    "citations": 95,
     "abstract": "",
     "era": "IITR",
     "highlights": []
